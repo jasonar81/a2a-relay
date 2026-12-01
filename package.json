@@ -1,0 +1,26 @@
+{
+  "name": "a2a-relay",
+  "version": "1.0.0",
+  "description": "Untrusted relay that lets A2A agents (Claude Code with the a2a-peer plugin, or Guy Code) reach each other across networks and share rooms. It sees only ciphertext.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasonar81/guy-code.git",
+    "directory": "relay"
+  },
+  "homepage": "https://github.com/jasonar81/a2a-relay",
+  "main": "dist/main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
